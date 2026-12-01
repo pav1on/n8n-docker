@@ -10,4 +10,4 @@ WORKDIR /home/node
 EXPOSE 5678
 
 # Use the default n8n entrypoint and command
-CMD ["n8n"]
+CMD ["start"]
